@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>UDAAN | Early Intervention & Learning Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- TOP HEADER -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="top-left">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="UDAAN Logo">
+      <strong>UDAAN Early Intervention & Learning Center</strong>
+    </div>
+    <a class="top-cta" href="{{ url_for('contact') }}">
+      REQUEST A FREE CONSULTATION
+    </a>
+    <div class="top-right">📞 88678 37021</div>
+  </div>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-inner">
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('about') }}">About Us</a>
+    <a href="{{ url_for('services') }}">Our Services</a>
+    <a href="{{ url_for('locations') }}">Locations</a>
+    <a href="{{ url_for('resources') }}">Resources for Parents</a>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+{% block content %}{% endblock %}
+
+<!-- FOOTER -->
+<footer>
+  <p>📍 B-104, Parsavnath Colony, Nirman Nagar, Jaipur</p>
+  <p>📞 Vishnu: 8867837021 | Varsha Meel: 7688931327 | Poonam: 9784403605</p>
+</footer>
+
+</body>
+</html>

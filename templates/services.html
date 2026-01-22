@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="page-banner">
+  <img src="{{ url_for('static', filename='images/banner.png') }}" alt="UDAAN Services Banner">
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+
+  <p style="text-align:center; max-width:900px; margin:0 auto 40px;">
+    At UDAAN Early Intervention & Learning Center, we offer structured,
+    individualized, and play-based programs designed to support every
+    child’s unique developmental needs.
+  </p>
+
+  <div class="service-grid">
+    <div>IEP – Individualized Education Program</div>
+    <div>Early Intervention Program (Age 2–6)</div>
+    <div>Activities of Daily Living (ADL)</div>
+    <div>Sensory Integration Therapy</div>
+    <div>Brain Gym & Cognitive Development</div>
+    <div>Gross & Fine Motor Skill Development</div>
+    <div>Emotional Regulation Activities</div>
+    <div>Play-Based & Group Interaction Sessions</div>
+  </div>
+</section>
+
+{% endblock %}

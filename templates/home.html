@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+  <div class="hero-inner">
+    <img class="hero-logo" src="{{ url_for('static', filename='images/logo.png') }}" alt="UDAAN Logo">
+
+    <h1>UDAAN</h1>
+    <p><strong>Early Intervention & Learning Center</strong></p>
+
+    <p>
+      A parent-run initiative supporting neurodivergent children through
+      early intervention, daily living skills, and structured learning.
+    </p>
+
+    <a class="top-cta" href="{{ url_for('contact') }}">
+      REQUEST A FREE CONSULTATION
+    </a>
+  </div>
+</section>
+
+{% endblock %}

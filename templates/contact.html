@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="form-wrap">
+  <div class="form-card">
+    <h2>Initial Consultation Request</h2>
+    <p>Please share a few details. Our team will contact you shortly.</p>
+
+    <form method="post" action="{{ url_for('contact') }}">
+      <input name="parent" placeholder="Parent / Guardian Name" required>
+      <input name="child" placeholder="Child Age" required>
+      <textarea name="message" rows="4" placeholder="Your concerns or questions"></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </div>
+</section>
+
+{% endblock %}
